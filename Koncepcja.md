@@ -1,0 +1,1 @@
+Koncepcja na dzień dzisiejszy jest niesprecyzowana.
