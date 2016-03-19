@@ -1,4 +1,4 @@
 #Nazwa aplikacji:
 Asystent Remontu
 #Opis:
-Aplikacja pozwalająca zarejestrowanie i dodanie swojej firmy,  zajmującej się usługami z branży budowniczej, do listy takowych firm. Możliwość lokalizacji usługi na mapie, razem z adresem. Aplikacja będzie przedstawiać  usługi, które oferuje firma, razem z cennikiem. Możliwość  dodania oceny jak i komentarza do konkretnej firmy, podsumowanie kosztów konkretnych usług.
+Asystent Remontu to aplikacja, która  nieco ułatwi życie, jak i zapamiętanie i udokumentowanie pewnych zmian, które mamy ochotę zrobić w naszym domu. Występują 3 funkcjonalności : pierwsza pozwala na dodanie i udokumentowanie(zdjęcie,opis,data,cena) czynności wykonanych, typu zakup przedmiotów lub usług danych firm związanych z  branżą budowniczą. Dzięki drugiej funkcjonalności, możliwe będzie podliczenie ceny wszystkich usług, lub przedmiotów nad którymi się zastanawiamy.Dodatkową funkcjonalnością będzie możliwość zrobienia listy zakupów, którą można wykorzystać nie tylko w budownictwie.
