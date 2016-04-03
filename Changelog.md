@@ -5,3 +5,4 @@
 * zmiana koncepcji
 * utworzona baza danych
 * wprowadzenie 3  funkcjonalności
+* wygląd + funkcjonalność  nowego elementu w historii
