@@ -7,7 +7,7 @@
 * wprowadzenie 3  funkcjonalności
 * wygląd + funkcjonalność  nowego elementu w historii
 
-#1.3#
+#v1.3#
 * pełna funkcjonalność nowego elementu
 * tworzenie folderu aplikacji
 * ikona aplikacji
