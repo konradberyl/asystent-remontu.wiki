@@ -6,3 +6,10 @@
 * utworzona baza danych
 * wprowadzenie 3  funkcjonalności
 * wygląd + funkcjonalność  nowego elementu w historii
+
+#1.3#
+* pełna funkcjonalność nowego elementu
+* tworzenie folderu aplikacji
+* ikona aplikacji
+* stworzono widok dotychczasowej historii
+* funkcjonalność dotychczasowej historii
