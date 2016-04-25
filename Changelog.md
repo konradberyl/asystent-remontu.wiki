@@ -15,5 +15,5 @@
 * funkcjonalność dotychczasowej historii
 
 #v1.4#
-*stworzenie aktywności kalkulator która umożliwia:
-*dodanie artykułów wraz z ich ceną do bazy danych odczytanie ich i wyświetlenie łącznej sumy którą trzeba będzie za nie zapłacić.
+* stworzenie aktywności kalkulator która umożliwia:
+* dodanie artykułów wraz z ich ceną do bazy danych odczytanie ich i wyświetlenie łącznej sumy którą trzeba będzie za nie zapłacić.
