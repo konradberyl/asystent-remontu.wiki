@@ -1,1 +1,1 @@
-Koncepcja na dzień dzisiejszy jest niesprecyzowana.
+![](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xat1/v/t34.0-12/13081899_1141452949218291_413061374_n.png?oh=4205920f29d516ec3162ee57c714727a&oe=572004F6&__gda__=1461771235_bdbe60afb9312bf05ae7b72d52d1e313)
