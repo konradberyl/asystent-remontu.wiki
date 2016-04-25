@@ -17,3 +17,7 @@
 #v1.4#
 * stworzenie aktywności kalkulator która umożliwia:
 * dodanie artykułów wraz z ich ceną do bazy danych odczytanie ich i wyświetlenie łącznej sumy którą trzeba będzie za nie zapłacić.
+* tworzenie dynamicznych przycisków modyfikacji aktualnej historii
+* Zmiana wyglądów przycisków 
+* Dodanie opcji usuwania elementu  z aktualnej historii
+* możliwość przesłania zdjęcia jak i opisu e-mailem dowolnego elementu z aktualnej historii
