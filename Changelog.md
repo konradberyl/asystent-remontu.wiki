@@ -15,9 +15,12 @@
 * funkcjonalność dotychczasowej historii
 
 #v1.4#
-* stworzenie aktywności kalkulator która umożliwia:
-* dodanie artykułów wraz z ich ceną do bazy danych odczytanie ich i wyświetlenie łącznej sumy którą trzeba będzie za nie zapłacić.
+* stworzenie aktywności kalkulator która umożliwia: dodanie artykułów wraz z ich ceną do bazy danych odczytanie ich i wyświetlenie łącznej sumy którą trzeba będzie za nie zapłacić
 * tworzenie dynamicznych przycisków modyfikacji aktualnej historii
 * Zmiana wyglądów przycisków 
-* Dodanie opcji usuwania elementu  z aktualnej historii
+* dodanie opcji usuwania elementu  z aktualnej historii
 * możliwość przesłania zdjęcia jak i opisu e-mailem dowolnego elementu z aktualnej historii
+
+#v1.5#
+* dodanie opcji modyfikacji elementu z aktualnej historii
+* stworzenie funkcjonalności listy zakupów  opartej na ViewPager, która umożliwia również dodanie zakupów do historii zakupów
