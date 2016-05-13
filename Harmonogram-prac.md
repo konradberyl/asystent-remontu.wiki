@@ -11,3 +11,8 @@
 * zmiana ikony aplikacji 
 *funkcjonalność dotychczasowej historii użytkownika, tj. informacje wyświetlane z bazy przy użyciu RecyclerView jak i CardView
 
+#06.04.2016 - 13.05.2016
+* możliwość modyfikacji(usuwanie,przesyłanie pocztą,edycja) aktualnej historii w funkcjonalności moja historia
+* funkcjonalność kalkulatora dla przedmiotów które chcemy kupić
+* lista zakupów z własną bazą danych na dzień teraźniejszy z możliwością zapisu do historii zakupów wraz z datą
+
