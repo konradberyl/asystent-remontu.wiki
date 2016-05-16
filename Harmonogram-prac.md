@@ -16,3 +16,5 @@
 * funkcjonalność kalkulatora dla przedmiotów które chcemy kupić
 * lista zakupów z własną bazą danych na dzień teraźniejszy z możliwością zapisu do historii zakupów wraz z datą
 
+#13.05.2016 - 16.05.2016
+* zmodyfikowany wygląd wszystkich funkcjonalności
