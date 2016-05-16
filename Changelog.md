@@ -24,3 +24,4 @@
 #v1.5#
 * dodanie opcji modyfikacji elementu z aktualnej historii
 * stworzenie funkcjonalności listy zakupów  opartej na ViewPager, która umożliwia również dodanie zakupów do historii zakupów
+* zmiana wyglądu mojej historii,rozkładu kosztów, listy zakupów
