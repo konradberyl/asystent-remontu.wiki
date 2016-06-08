@@ -22,3 +22,6 @@
 #16.05.2016 - 08.06.2016
 * zmodyfikowany rozkład kosztów informujący w dialogu czy stać nas na zakup przedmiotu/ów, czy nie.
 * poprawione błędy w aktualnej historii przy dodaniu nowego elementu bez zdjęcia
+* usunięcie Out Of Memory Error, usunięcie błędu w mojej historii
+* zabezpieczenie pustych pól
+* oczyszczenie projektu ze zbędnych plików, poprawienie kodu
