@@ -25,4 +25,9 @@
 * dodanie opcji modyfikacji elementu z aktualnej historii
 * stworzenie funkcjonalności listy zakupów  opartej na ViewPager, która umożliwia również dodanie zakupów do historii zakupów
 * zmiana wyglądu mojej historii,rozkładu kosztów, listy zakupów
+
+#v1.6#
 * modyfikacja funkcjonalności rozkładu kosztów - podsumowanie oparte o custom dialog, możliwość zmiany ceny maksymalnej
+* usunięcie OOME z funkcjonalności lista zakupów
+* usunięcie błędu w mojej historii
+* zabezpieczenie pustych pól
