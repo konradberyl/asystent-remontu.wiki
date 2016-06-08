@@ -18,3 +18,7 @@
 
 #13.05.2016 - 16.05.2016
 * zmodyfikowany wygląd wszystkich funkcjonalności
+
+#16.05.2016 - 08.06.2016
+* zmodyfikowany rozkład kosztów informujący w dialogu czy stać nas na zakup przedmiotu/ów, czy nie.
+* poprawione błędy w aktualnej historii przy dodaniu nowego elementu bez zdjęcia
