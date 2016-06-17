@@ -1,1 +1,1 @@
-Projekt z przedmiotu PUMO - asystent remontu
+Asystent Remontu
