@@ -1,5 +1,0 @@
-![](https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xap1/v/t34.0-12/13082083_1177062055660435_90245172_n.jpg?oh=9fdf1c51a24579114cff0656d1735c3e&oe=5720021F&__gda__=1461787845_66a3ee9b31d85306d2c28a4da65356e6)
-![](https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xtp1/v/t34.0-12/13082079_1177062062327101_1761381711_n.jpg?oh=ed8f679fbf3d3cf5cb5c6f5c2e27935f&oe=5720E4AB&__gda__=1461781516_5f3a1652af4fe0ff734e095a82405aeb)
-![](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xaf1/v/t34.0-12/13081848_1177062048993769_1877171879_n.jpg?oh=659bbd0d66ccad0085f49d0d27208df7&oe=57200E88&__gda__=1461795545_e4ab1e7a979633817d4bcd7f50ca58a0)
-![](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xft1/v/t34.0-12/13059676_1177062052327102_569312222_n.jpg?oh=496ed8ee13e886265ff381802cbca34b&oe=572003CB&__gda__=1461778747_0ecdc92281a2cd224035385d764f43af)
-![](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xla1/v/t34.0-12/13059704_1177062058993768_530199637_n.jpg?oh=f2c340c408eb313ac9097d90c3c30724&oe=5720E858&__gda__=1461796461_0b5f7a34b34c8e386c7e6e0dfab8956a)
