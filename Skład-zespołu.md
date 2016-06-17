@@ -1,3 +1,0 @@
-**Konrad Bersztolc**
-
-**Krystian Chalimoniuk**
